@@ -17,6 +17,8 @@
 
 - keyword to keep up with fastest growing agent skill on github
 
+- when doing research about a fiedl: ask what theory or must know ... about before doing this research,  give me a direction of what to read and need to understand for the context of this research
+
 
 - i need a system to organize the knowledge:
   - an answer from gemini 
